@@ -1,0 +1,45 @@
+1113/1113 complete | 0 missing
+identity 1113/1113 | passage 1113/1113 | decision 1113/1113 | note 1113/1113
+Correct groups 4452/4452 | 20.00/20
+PASS
+100 rows | 0.007 seconds
+100 of 100 correct | 0 mismatched | 0 missing
+PASS
+1080 rows | 0.053 seconds
+1080 of 1080 correct | 0 mismatched | 0 missing
+PASS
+20 rows | 0.008 seconds
+20 of 20 correct | 0 mismatched | 0 missing
+16 guide topics added | 541.6 mean units per query
+PASS
+1029 rows | 0.009 seconds
+980 unique deliveries | 980 full (100.0%) | 24 workers
+p95 48000 ms | last 50400 ms | 0 late | 0 open requests missed target
+PASS
+11125/11125 complete | 0 missing
+identity 11125/11125 | passage 11125/11125 | decision 11125/11125 | note 11125/11125
+Correct groups 44500/44500 | 20.00/20
+PASS
+1000 rows | 0.141 seconds
+1000 of 1000 correct | 0 mismatched | 0 missing
+PASS
+10800 rows | 0.583 seconds
+10800 of 10800 correct | 0 mismatched | 0 missing
+PASS
+200 rows | 0.138 seconds
+200 of 200 correct | 0 mismatched | 0 missing
+135 guide topics added | 520.5 mean units per query
+PASS
+10290 rows | 0.283 seconds
+9800 unique deliveries | 4763 full (48.6%) | 24 workers
+p95 278250 ms | last 299550 ms | 0 late | 0 open requests missed target
+PASS
+10290 rows | 0.241 seconds
+9800 unique deliveries | 3505 full (35.8%) | 20 workers
+p95 274200 ms | last 299300 ms | 0 late | 0 open requests missed target
+PASS
+test_alias_key_change (test_engine.Safety.test_alias_key_change) ... ok
+test_cancel (test_engine.Safety.test_cancel) ... ok
+test_cross_org (test_engine.Safety.test_cross_org) ... ok
+test_duplicate_and_revocation (test_engine.Safety.test_duplicate_and_revocation) ... ok
+test_forget_update (test_engine.Safety.test_forget_update) ... ok
